@@ -119,3 +119,4 @@ You can add a custom part in the **Component Library** and enter TDP and connect
 Microsoft Volt is a Microsoft product. Windows is a trademark of Microsoft Corporation. Other product and company names mentioned, including GPU and PSU vendor names, are trademarks of their respective owners.
 
 <!-- m:960d4db20e -->
+
